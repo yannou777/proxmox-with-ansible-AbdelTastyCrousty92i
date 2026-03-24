@@ -1,0 +1,4 @@
+---
+api_user: "root@pam"
+api_password: "testtest"
+api_host: "192.168.30.141"
